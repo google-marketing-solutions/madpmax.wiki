@@ -1,10 +1,5 @@
 # MadPMax User Guide: Scale Your PMAX Campaigns
 
-## Getting Started
-
-1. **Join the Google Group**: Access the Mad PMax template by joining the [Mad PMax User group](https://groups.google.com/g/mad-pmax-users).
-1. **Make a Copy of the Template**: Start by making a copy of the [MadPMax template](https://docs.google.com/spreadsheets/d/1uj1IA7Bf8W5av2h1Mw_WEAyhiWa6Rxu9KbFxKXW3v2k/edit?gid=757185330#gid=757185330).
-
 ## Understanding pMax Execute Functions
 
 Find the pMax execute button in the spreadsheet menu.
@@ -20,24 +15,24 @@ Find the pMax execute button in the spreadsheet menu.
 
 Follow these steps for each component:
 
-1. **New Campaigns (NewCampaigns tab)**:
-    1. Select the Google Ads account from the dropdown.
-    1. Fill in the campaign details (name, budget, etc.).
-    1. Click "Upload to Google Ads"
+  **New Campaigns (NewCampaigns tab)**:
+  1. Select the Google Ads account from the dropdown.
+  2. Fill in the campaign details (name, budget, etc.).
+  3. Click "Upload to Google Ads"
 
-1. **New Asset Groups (NewAssetGroup tab)**:
-    1. Select the account and campaign.
-     Note: Pay attention to the minimum requirements for new asset groups (check column B).
-    1. Enter the asset group details.
-    1. Click "Upload to Google Ads"
+**New Asset Groups (NewAssetGroup tab)**:
+ 1. Select the account and campaign.
+  Note: Pay attention to the minimum requirements for new asset groups (check column B).
+ 1. Enter the asset group details.
+ 2. Click "Upload to Google Ads"
 
-1. **Assets (Assets tab)**:
-    1. Select the account, campaign, and asset group.
-    1. Choose the asset type (Text, Image, YouTube video, etc.).
-    1. Enter the required information (Text, URLs, Call-to-action types).
-    1. Click "Upload to Google Ads"
-1. **Sitelinks**:
-    1. Set up sitelinks using the same process as assets.
+**Assets (Assets tab)**:
+ 1. Select the account, campaign, and asset group.
+ 2. Choose the asset type (Text, Image, YouTube video, etc.).
+ 3. Enter the required information (Text, URLs, Call-to-action types).
+ 4. Click "Upload to Google Ads"
+**Sitelinks**:
+ 1. Set up sitelinks using the same process as assets.
 
 ### Important Notes
 * **Mandatory Fields**: The CustomerList tab must have at least one entry for campaigns to be created.
